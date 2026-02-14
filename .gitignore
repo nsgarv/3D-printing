@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+._*
+
+# Generated G-code (large files, regenerate with print.sh)
+gcode/
+
+# PrusaSlicer community config (submodule / cloned repo)
+PrusaSlicer-Ender3-v3-SE-Config/
+
+# STL/OBJ models (can be large, downloaded as needed)
+# Uncomment the line below to exclude models from the repo
+# models/
